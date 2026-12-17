@@ -79,7 +79,7 @@ sheets:
   - _block: features
     items:
     - image: /images/syncify-conflict.webp
-      description: Studying overlaps the gym, so the gym moves to 7 PM
+      description: A new meeting overlaps the gym, so the gym moves to 7 PM
       title: Fixes conflicts
       what: When two plans overlap, it moves the flexible one and shows you the new schedule first.
       why: Rebuilding the day by hand took too much effort.
@@ -89,7 +89,7 @@ sheets:
       what: Add an assignment and its due date. It finds study sessions that fit around your day.
       why: Students had free hours but didn't know how to use them.
     - image: /images/syncify-friends.webp
-      description: A friend is studying now, and two more are free tomorrow
+      description: A friend is studying now, and two are free tomorrow
       title: Finds time with friends
       what: See who's free or already studying, and join them.
       why: Last-minute changes cost students their time with other people.
@@ -107,7 +107,7 @@ sheets:
 - tab: Test
   title: 10 students showed us it was asking for too much
   text: |-
-    We tested the prototype with 10 students, then changed what got in their way.
+    We tested it ourselves first, then with 10 students, and changed what got in their way.
 
     We also planned for the two biggest risks, trust and privacy.
   visual:
