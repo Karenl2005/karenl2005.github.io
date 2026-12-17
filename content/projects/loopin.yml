@@ -1,4 +1,4 @@
-title: 'A wristband that finds your friends at festivals'
+title: A wristband that finds your friends at festivals
 organization: LoopIn
 role: Co-Founder
 short_name: LoopIn
@@ -16,29 +16,16 @@ overview:
   team: Five co-founders
   when: September 2026 - present
   skills: Customer discovery, competitive analysis, positioning
-  problem: Festival crowds overload cell networks, so texts, calls and location sharing stop working.
-  what_i_did: Led competitor and market research, interviewed customers and worked on the survey.
-  result: 68 interviews, 127 survey responses and an app prototype. Next, we build the band and beta test it.
+  problem: Festival crowds overload cell networks, so texts, calls and location sharing stop working right when you need them.
+  what_i_did: Led market and competitor research, interviewed customers and worked on the survey that shaped the product.
+  result: 68 interviews and 127 survey responses shaped our app prototype. Next, we build the band and beta test it.
 sheets:
-- tab: Product
-  title: Open the app, pick a friend, follow the arrow
-  text: |-
-    Everyone in the group wears a band that pairs with their phone.
-
-    The map shows where your friends are. Tap one, and an arrow and a distance take you to them. No cell service needed.
-  visual:
-  - _block: phones
-    items:
-    - image: /images/loopin-map.webp
-      description: LoopIn map showing five friends around a festival
-    - image: /images/loopin-find.webp
-      description: LoopIn find screen with an arrow pointing to a friend 230 metres away
 - tab: Problem
-  title: Losing your friends is normal, and it's stressful
+  title: 9 in 10 people we surveyed had lost someone from their group
   text: |-
-    It happened to me. A friend left our group to find a bathroom, and we had to leave the festival grounds just to get enough signal to look for her.
+    It happened to me too. A friend left our group to find a bathroom, and we had to leave the festival grounds just to get enough signal to look for her.
 
-    Our survey showed we weren't the exception.
+    Our survey showed how common that is, and how stressful.
   visual:
   - _block: dots
     items:
@@ -48,12 +35,31 @@ sheets:
       text: said poor cell service made it hard to reconnect
     - count: 7
       text: felt stressed or worried about someone's safety
-- tab: Market
-  title: Every option today has a gap
+- tab: Pivot
+  title: We dropped two ideas because the evidence wasn't there
   text: |-
-    I compared the workarounds people use with the devices already on sale.
+    We'd already put work into both. One problem wasn't big enough to solve, and the other was too easy to copy.
 
-    The market leader says it has 68,000+ users, so people will buy a friend-finder. Our position: it belongs on your wrist, not in your hand.
+    But safety kept coming up in our runner interviews, and following that led us to festivals.
+  visual:
+  - _block: cards
+    items:
+    - label: Dropped
+      title: Fuel for runners
+      note: Crowded market, and the problem wasn't big enough
+    - label: Dropped
+      title: A safety map for runners
+      note: Real worry, but easy to copy and easy to stop using
+    - label: Building
+      title: Finding friends at festivals
+      note: Urgent, common, and phones don't solve it
+      highlight: true
+- tab: Market
+  title: Every option today leaves a gap
+  text: |-
+    I compared the workarounds people already use with the devices on sale.
+
+    The market leader says it has 68,000+ users, so there's demand for a friend-finder. Our position is that it belongs on your wrist, not in your hand.
   visual:
   - _block: table
     headings:
@@ -83,26 +89,20 @@ sheets:
       - 'Yes'
       - 'Yes'
       highlight: true
-- tab: Decision
-  title: We dropped two ideas before this one
+- tab: Product
+  title: Open the app, pick a friend, follow the arrow
   text: |-
-    We'd already put work into both, but the evidence wasn't there. One problem wasn't big enough, and the other was too easy to copy.
+    Everyone in the group wears a band that pairs with their phone.
 
-    Safety kept coming up in our runner interviews, and that's what pointed us to festivals.
+    The map shows where your friends are. Tap one, and an arrow and a distance take you to them. No cell service needed.
   visual:
-  - _block: cards
+  - _block: phones
     items:
-    - label: Dropped
-      title: Fuel for runners
-      note: Crowded market, and the problem wasn't big enough
-    - label: Dropped
-      title: A safety map for runners
-      note: Real worry, but easy to copy and easy to stop using
-    - label: Building
-      title: Finding friends at festivals
-      note: Urgent, common, and phones don't solve it
-      highlight: true
-- tab: Reflection
+    - image: /images/loopin-map.webp
+      description: LoopIn map showing five friends around a festival
+    - image: /images/loopin-find.webp
+      description: LoopIn find screen with an arrow pointing to a friend 230 metres away
+- tab: Next steps
   title: Next, we build it and test it in a real crowd
   text: |-
     About 8 in 10 people said they'd be likely to use LoopIn at their next outdoor festival. Now we find out how it holds up at one.

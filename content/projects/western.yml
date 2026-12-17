@@ -1,4 +1,4 @@
-title: Rethinking how Western teaches health sciences
+title: Making Western's health programs more competitive
 organization: Western University
 role: Innovation Fellow
 short_name: Western University
@@ -10,55 +10,37 @@ order: 5
 featured: false
 show: true
 overview:
-  summary: I'm one of 24 students helping Western change how it teaches health sciences.
-  team: 24 students, with 8 of us on research
+  summary: I'm a fellow in the first year of Western's Collaborative Innovation Lab, researching how its health programs can stand out.
+  team: 24 fellows, chosen from 220 applicants
   when: September 2026 - present (in progress)
-  skills: Market research, design thinking
-  problem: Undergrad health education is siloed. Students rarely learn with people from other health professions.
-  what_i_did: So far, I've compared 12 Canadian programs with my team. I reviewed Manitoba and Saskatchewan.
-  result: Still in progress. Entrepreneurship is the biggest gap so far, and international schools are next.
+  skills: Market research, benchmarking
+  problem: Western wants its health programs to be more competitive. First, it needs to know what other schools offer and where the gaps are.
+  what_i_did: Scored 12 Canadian programs on eight areas with my research team. I covered Manitoba and Saskatchewan.
+  result: In progress. Entrepreneurship is the biggest gap so far, which could be Western's chance to stand out.
   link: https://www.uwo.ca/fhs/programs/cil/index.html
   link_text: About the lab
 sheets:
 - tab: Problem
-  title: Health care runs on teams, but students train apart
+  title: Western wants its health programs to be more competitive
   text: |-
-    At Western, undergrad health programs are siloed. You can finish a degree with very little interprofessional education (IPE), which means learning with students from other health professions.
+    This is the lab's first year. Western brought together 24 undergrad and grad students to research what other schools do and recommend what to add.
 
-    Our job is to recommend how to bring three things into the programs Western already has.
+    We're focused on three areas that Western's health programs don't offer enough of today.
   visual:
   - _block: cards
     items:
-    - label: Interprofessional education
-      title: Learn with other health professions, not just your own
-      highlight: true
+    - label: Interprofessional education (IPE)
+      title: Learning with students from other health professions
     - label: Entrepreneurship
-      title: Turn health problems into ideas you can build
+      title: Turning health problems into ideas you can build
     - label: AI
-      title: Use new tools in class and in practice
-- tab: Team
-  title: Our team is proof that it works
+      title: Using new tools in class and in practice
+- tab: Approach
+  title: We scored 12 programs on the same 8 areas
   text: |-
-    We come from different health programs and different years, from undergrad to grad school.
+    We took the programs from the Maclean's rankings, so the list was systematic and not just schools we'd heard of.
 
-    Everyone brings their own way of thinking, industry knowledge and skills. I hear perspectives here that I'd never get in my own classes, and that's the case for IPE.
-  visual:
-  - _block: numbers
-    items:
-    - number: '24'
-      text: fellows on one project
-    - number: '220'
-      text: students applied
-    - number: '8'
-      text: of us on market research
-    - number: '12'
-      text: Canadian programs compared so far
-- tab: Benchmark
-  title: Entrepreneurship is the biggest gap
-  text: |-
-    We took our 12 programs from the Maclean's rankings, so the scan was systematic and not just schools we'd heard of.
-
-    Then we scored each one on the same eight areas, from 0 (not offered) to 4 (exceptional). Schools are strongest at hands-on learning and weakest at entrepreneurship.
+    Then we scored each one from 0 (not offered) to 4 (exceptional), so we could compare them side by side. Entrepreneurship came out lowest.
   visual:
   - _block: bars
     title: Average score across the programs
@@ -92,9 +74,9 @@ sheets:
       highlight: true
     note: First-pass scores from public information. Entrepreneurship covers 11 programs and technology covers 10.
 - tab: Findings
-  title: Plenty of schools do one half well
+  title: No school brings it all together for every student
   text: |-
-    Some teach students to work across professions. Others teach them to build something new. We haven't found one that fully does both for every health student.
+    Some teach students to work across professions. Others teach them to build something new. We haven't found one that fully does both.
 
     Ottawa comes closest, but its sprints are optional and run outside Health Sciences.
   visual:
@@ -121,12 +103,12 @@ sheets:
       - Saskatchewan
       - A small team running short online events
       - Entrepreneurship, as far as we could find
-- tab: Western
-  title: Western's gap is access, not resources
+- tab: Opportunity
+  title: Western has the pieces. Students have to go find them
   text: |-
-    Most of what Western offers is optional, so students have to go looking for it.
+    Most of what Western offers is optional, so it only reaches students who look for it.
 
-    It also has an advantage. Many of its health professions share one faculty, while schools like Montréal split them up.
+    Western also has an advantage. Many of its health professions share one faculty, while schools like Montréal split them up.
   visual:
   - _block: columns
     columns:
@@ -139,12 +121,12 @@ sheets:
       points:
       - Entrepreneurship in every Health Sciences degree
       - One experience that mixes professions and building something
-- tab: What's next
+- tab: Next steps
   title: 'Next up: international schools, then interviews'
   text: |-
     Websites show what schools offer, not whether it works. That's what the interviews are for.
 
-    One early idea from our team is a short, for-credit challenge each term, with mixed teams and local hospitals as partners. We still need to test it.
+    One early idea is a short, for-credit challenge each term, with mixed teams and local hospitals as partners. We still need to test it.
   visual:
   - _block: cards
     items:

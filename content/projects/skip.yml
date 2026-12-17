@@ -1,4 +1,4 @@
-title: 'Testing offers to keep Skip+ members ordering'
+title: Testing offers to keep Skip+ members ordering
 organization: SkipTheDishes
 role: Product Management Intern
 short_name: SkipTheDishes
@@ -12,20 +12,20 @@ order: 1
 featured: true
 show: true
 overview:
-  summary: I designed and ran an offer test for Skip+, SkipTheDishes' paid membership.
+  summary: I ran an offer test for Skip+, SkipTheDishes' paid membership, from the brief to the final recommendation.
   team: Brief owner, with Creative and Owned Channels
   when: January - February 2026
   skills: Experimentation, segmentation, lifecycle
-  problem: Free trials were expiring, and members had to decide if Skip+ was worth paying for.
-  what_i_did: Paired a higher discount with a higher minimum order, for two segments in three cities.
-  result: Average orders landed 28% to 35% above the minimum, in both runs.
+  problem: A wave of free trials was ending, and members had to decide if Skip+ was worth paying for.
+  what_i_did: Designed an offer that gave bigger discounts on bigger orders, then tested it twice with two segments in three cities.
+  result: Orders averaged 28% to 35% above the minimum, and 82% to 87% of active members ordered again within 28 days.
 sheets:
 - tab: Problem
-  title: The goal changed from getting sign-ups to keeping them
+  title: We had grown quickly. Now we had to keep people
   text: |-
-    Skip+ had grown quickly through free trials, and a wave of them was about to end. Members now had to choose to pay.
+    Free trials had grown Skip+, but a wave of them was ending. The question changed from how to get members to how to make the membership worth paying for.
 
-    I owned the project from the brief to the final recommendation.
+    My manager gave me the project end to end, with an open brief: make Skip+ feel more valuable to paying members.
   visual:
   - _block: before_after
     before_label: Before
@@ -33,11 +33,11 @@ sheets:
     after_label: Now
     after: Why would they stay?
 - tab: Hypothesis
-  title: A bigger discount works if a bigger order pays for it
+  title: 'My hypothesis: pair a bigger discount with a bigger order'
   text: |-
-    Skip's vouchers usually capped at around 25% off. Going higher should make the membership feel more valuable, but it cuts into margin.
+    Skip usually capped discounts at around 25%. Going higher would make the membership feel more valuable, but it cuts into margin.
 
-    So the offer only unlocked on a bigger order. Inactive members got the deeper discount because they needed a stronger reason to come back.
+    So I tied the discount to a minimum order. Inactive members got the deeper offer, because they needed a stronger reason to come back.
   visual:
   - _block: pictures
     items:
@@ -50,12 +50,12 @@ sheets:
       title: Inactive for 30+ days
       caption: 30% off up to $20, $40 minimum
     note: Two runs in Toronto, Winnipeg and Calgary. 300K+ codes each, by email, push and in-app message.
-- tab: Tradeoff
-  title: My instinct was based on the wrong customer
+- tab: Decision
+  title: I was wrong about the minimum, and the data showed it
   text: |-
-    I wanted a lower minimum for inactive members, because one meal rarely costs more than $30. My manager knew Skip+ members better and pushed for $40.
+    I wanted a minimum of around $30 for inactive members, because the students I talked to rarely spend more than that on a meal. My manager knew Skip+ members better and pushed for $40.
 
-    We went with $40. Now I check my assumptions with whoever is closest to the customer before I pick a number.
+    We went with $40, and they spent well over it. Now I check my assumptions with whoever is closest to the customer before I pick a number.
   visual:
   - _block: cards
     items:
@@ -67,11 +67,11 @@ sheets:
       title: Inactive members averaged $52 to $54, well over the minimum
       highlight: true
 - tab: Results
-  title: It held up twice, in both segments
+  title: It worked in both runs, with both segments
   text: |-
-    82% to 87% of active members ordered again within 28 days, and so did 53% to 56% of inactive members.
+    Every group spent well over its minimum. 82% to 87% of active members ordered again within 28 days.
 
-    The small change between runs is probably noise. The consistency is what gave me confidence to recommend scaling it.
+    So did 53% to 56% of inactive members, without needing another offer. That gave me the confidence to recommend scaling it.
   visual:
   - _block: bars
     title: Average order vs. the minimum
@@ -94,12 +94,12 @@ sheets:
       value: 54.12
       line: 40
     note: The yellow line is the minimum order.
-- tab: Reflection
-  title: Scale the active offer, then find the ceiling
+- tab: Next steps
+  title: I recommended scaling it, then testing a higher minimum
   text: |-
-    Both groups cleared their minimum by more than $12 on average, so there's room to ask for more.
+    Both groups beat their minimum by more than $12 on average, so there was room to ask for more.
 
-    My contract ended soon after the second run, with the next test ready to hand off.
+    My contract ended soon after the second run, and I left the next test ready to hand off.
   visual:
   - _block: columns
     columns:

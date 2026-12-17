@@ -1,4 +1,4 @@
-title: 'An AI calendar that fixes your day when plans change'
+title: An AI calendar that fixes your day when plans change
 organization: Syncify
 role: UX Research and Product Design Lead
 short_name: Syncify
@@ -16,14 +16,14 @@ overview:
   team: Six Ivey HBA1 students
   when: April 2026
   skills: Design thinking, user research, prototyping
-  problem: Student schedules change constantly, but calendars are static and have to be fixed by hand.
-  what_i_did: Led research and design through five stages of design thinking, and built the prototype.
+  problem: Students' plans change constantly, but calendars don't. Every change has to be fixed by hand.
+  what_i_did: Led research and design, from a 35-person survey to a clickable prototype.
   result: A working prototype, tested with 10 students and improved from their feedback.
   link: https://bell-read-20592972.figma.site
   link_text: Try the prototype
 sheets:
 - tab: Empathize
-  title: We asked what students do, not what they want
+  title: I surveyed 35 students about how they plan
   text: |-
     I wrote a 20-question survey and collected 35 responses from Western and other schools.
 
@@ -39,11 +39,11 @@ sheets:
     - time: Evening
       text: He's missed the gym, and everyone he'd study with has gone home
 - tab: Define
-  title: The problem wasn't planning. It was replanning
+  title: The real problem was replanning
   text: |-
     We grouped the pain points into themes, then kept asking why until we reached the cause.
 
-    That changed the brief. Students didn't need another planner. They needed one that could keep up.
+    That changed what we built. Students didn't need another planner. They needed one that could keep up with them.
   visual:
   - _block: five_whys
     items:
@@ -79,17 +79,17 @@ sheets:
   - _block: features
     items:
     - image: /images/syncify-conflict.webp
-      description: Syncify moving a gym session from 5 PM to 7 PM because a study session overlaps it
+      description: Studying overlaps the gym, so the gym moves to 7 PM
       title: Fixes conflicts
       what: When two plans overlap, it moves the flexible one and shows you the new schedule first.
       why: Rebuilding the day by hand took too much effort.
     - image: /images/syncify-planning.webp
-      description: Syncify splitting a six-hour assignment into three study sessions
+      description: A six-hour assignment, split into three study sessions
       title: Plans your work
       what: Add an assignment and its due date. It finds study sessions that fit around your day.
       why: Students had free hours but didn't know how to use them.
     - image: /images/syncify-friends.webp
-      description: Syncify showing a friend studying at the library and when other friends are free
+      description: A friend is studying now, and two more are free tomorrow
       title: Finds time with friends
       what: See who's free or already studying, and join them.
       why: Last-minute changes cost students their time with other people.

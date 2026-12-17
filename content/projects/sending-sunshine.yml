@@ -1,4 +1,4 @@
-title: Growing a charity's following to 50K+
+title: Growing a charity's Instagram from 15K to 50K+
 organization: Sending Sunshine
 role: Social Media Manager
 short_name: Sending Sunshine
@@ -9,13 +9,13 @@ order: 3
 featured: true
 show: true
 overview:
-  summary: I grew the audience and volunteer base for a Canadian charity that sends handwritten cards to seniors.
+  summary: I led social media for Sending Sunshine, a Canadian charity that sends handwritten cards to seniors.
   team: Led a team of 15 creators
   when: February 2024 - March 2026
   skills: Growth, content strategy, team leadership
-  problem: The charity runs on handwritten cards, so it needs a steady flow of new volunteers.
-  what_i_did: Led 15 creators through 100+ campaigns, testing creative and messaging every week.
-  result: The charity now has 50K+ followers across Instagram, TikTok and Pinterest.
+  problem: The charity runs on handwritten cards, so it needs a steady flow of new volunteers to write them.
+  what_i_did: Led 15 creators through 100+ campaigns across three platforms, testing creative and messaging every week.
+  result: Instagram grew from 15K to 50K+ followers in my two years there.
   links:
   - text: Instagram
     link: https://www.instagram.com/sendingsunshineca/
@@ -25,16 +25,21 @@ overview:
     link: https://ca.pinterest.com/sendingsunshineca/
 sheets:
 - tab: Problem
-  title: Followers don't write cards. Volunteers do
-  text: Every card depends on someone choosing to write it. So growth on social had to turn into people taking part, not just watching.
+  title: Growth only mattered if it brought in card writers
+  text: Every card depends on someone choosing to write it. So our job on social was to turn followers into volunteers, not just get views.
   visual:
-  - _block: steps
+  - _block: pictures
     items:
-    - See a post
-    - Follow along
-    - Write a card for a senior
+    - image: /images/sunshine-cards.webp
+      title: What volunteers make
+      caption: Handwritten and handmade cards
+      description: A pile of colourful handmade spring cards
+    - image: /images/sunshine-senior.webp
+      title: Who they're for
+      caption: Seniors, mostly in care homes
+      description: A senior holding several handmade cards
 - tab: System
-  title: A weekly loop, so we weren't guessing
+  title: I built a weekly loop, so we weren't guessing
   text: I led 15 creators across Instagram, TikTok and Pinterest. Each week's results shaped what we made the next week.
   visual:
   - _block: cards
@@ -66,16 +71,16 @@ sheets:
     - text: Post about us on your story
     - text: Help a senior in your community
 - tab: Results
-  title: More followers, but the cards are what count
-  text: Followers helped people find us. What matters is how many of them picked up a pen.
+  title: Instagram more than tripled in two years
+  text: Followers helped people find us. What matters most is how many of them picked up a pen.
   visual:
   - _block: numbers
     items:
+    - number: 50K+
+      text: Instagram followers by March 2026, up from 15K
     - number: 300K+
       text: cards written for seniors
     - number: 20K+
       text: volunteers
-    - number: 50K+
-      text: followers across Instagram, TikTok and Pinterest
     - number: 500+
       text: people in the Bingo challenge

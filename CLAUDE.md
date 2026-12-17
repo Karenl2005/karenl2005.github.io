@@ -10,6 +10,7 @@
 - Home page: green mat, then graph paper with projects, then the mat again.
 - Projects: equal-size cover, company, title, role. No descriptions, no highlighted results. Titles are plain statements a stranger understands.
 - Covers use real brand colours, logos or screenshots, not icons. `cover.picture` fills the whole tile.
-- Sending Sunshine's 50K+ is the total across Instagram, TikTok and Pinterest, never Instagram alone.
+- Sending Sunshine's 15K to 50K+ is Instagram only, during Karen's time there (February 2024 - March 2026). It has dropped since, so always tie it to that period.
+- Case studies read like a PM portfolio: problem, approach, decision, result, next steps. Titles state the point. Say what Karen owned.
 - Three projects show on the home page (`featured: true`). The rest sit behind the See more button.
 - Karen also edits in Pages CMS, so pull the latest version before changing anything.

@@ -9,20 +9,20 @@ order: 4
 featured: false
 show: true
 overview:
-  summary: I led Make It Right, a $15,000 test to see which of three rewards best won back Skip+ members.
+  summary: I led Make It Right, a $15,000 test of three rewards to win back Skip+ members after a bad delivery.
   team: Pilot lead, with Customer Engagement and Creative
   when: May - June 2025
   skills: Product brief, KPI setting, A/B/C testing
-  problem: Members were slower to reorder after a delivery issue, and Skip's old recovery program had stopped running.
-  what_i_did: Led the revamp, from the analysis and brief to testing a voucher, points and account credit against each other.
-  result: Account credit was used the most. Other priorities came first, so it wasn't rolled out.
+  problem: Members were slower to order again after a delivery issue, and the program meant to win them back had stopped running.
+  what_i_did: Found where members were dropping off, set the goals, wrote the brief and led a three-way test.
+  result: Account credit was the most-used reward. Other priorities came first, so it wasn't rolled out.
 sheets:
 - tab: Problem
-  title: A refund doesn't bring people back
+  title: A refund alone wasn't bringing members back
   text: |-
-    It returns their money, but it gives them no reason to order again.
+    A refund returns their money, but it gives them no reason to order again. My reporting helped the team see that members were slower to reorder after a delivery issue.
 
-    My reporting helped the team see that members were slower to reorder after a delivery issue. The old apology program had been down since November 2024.
+    The old apology program had been down since November 2024, so I led the project to bring it back.
   visual:
   - _block: cards
     items:
@@ -34,13 +34,13 @@ sheets:
       title: '"They said sorry and gave me $10. I''ll try again."'
       highlight: true
 - tab: Metric
-  title: 'The metric: how many members order again within 7 days'
+  title: 'My success metric: 7-day reorder rate'
   text: |-
-    We tracked the 7-day reorder rate: the share of members who order again within a week of a delivery issue.
+    That's the share of members who order again within 7 days of a delivery issue.
 
-    I chose day 7 because reordering slowed down between day 7 and day 14. So the goal was to bring people back before the habit faded.
+    I chose day 7 because reordering slowed down between day 7 and day 14. That was our window to win someone back.
 
-    Members with a refunded delivery fee or tip had the lowest rate, so they got their own target.
+    Members with a refunded delivery fee or tip had the lowest rate, so I gave them their own goal.
   visual:
   - _block: bars
     title: 7-day reorder rate after a delivery issue
