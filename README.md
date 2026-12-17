@@ -27,7 +27,7 @@ Your site updates by itself a minute or two after you save a change.
 2. Under **Resume (PDF)**, upload the new PDF and pick it.
 3. Press **Save**.
 
-The PDF is public. The copy here has your phone number taken out, so take it out of new versions too.
+The PDF is public, so leave out anything you want kept private.
 
 ## If something breaks
 
@@ -35,11 +35,8 @@ The last working version stays online. Open the **Actions** tab on GitHub and cl
 
 Anyone can see this project's files and their old versions, so don't save anything private here, even in a hidden project.
 
-## First-time setup
+## Setup
 
-1. Create a public repository called `YOUR-USERNAME.github.io` and add these files to its `main` branch.
-2. In the repository, go to **Settings > Pages** and set **Source** to **GitHub Actions**.
-3. Open the **Actions** tab, choose **Publish site**, then **Run workflow**.
-4. Put your address in **Web address** under **Resume and contact**, so shared links show a preview.
+In **Settings > Pages**, **Source** must be set to **GitHub Actions**. Otherwise this page shows up instead of the site.
 
 To look at the site on your own computer: `npm install`, then `npm run build`, then `npx serve _site`.
