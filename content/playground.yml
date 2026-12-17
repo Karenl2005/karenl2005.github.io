@@ -1,0 +1,9 @@
+heading: Playground
+text: Things I make for fun.
+project:
+  title: DrizzyGotchi
+  text: A virtual pet Drake.
+  image: /images/drizzygotchi.png
+  description: Pixel art character in a black cap and gold chain on a stage
+  link: https://drizzygotchi.ai.studio
+  link_text: Play it

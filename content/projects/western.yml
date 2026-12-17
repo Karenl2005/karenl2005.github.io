@@ -1,0 +1,147 @@
+title: 'Planning a new health program for Western'
+organization: Western University
+role: Innovation Fellow
+short_name: Western University
+status: In progress
+icon: graduation-cap
+cover:
+  color: blue
+  bars:
+  - label: Hands-on learning
+    value: 3.17
+  - label: Research
+    value: 3
+  - label: Across professions
+    value: 2.33
+  - label: Technology and AI
+    value: 2
+  - label: Entrepreneurship
+    value: 1.73
+    highlight: true
+order: 5
+featured: false
+show: true
+overview:
+  summary: I'm researching a new signature program for Western's Faculty of Health Sciences.
+  team: Eight fellows on market research
+  when: September 2026 - present (in progress)
+  skills: Market research, benchmarking, design thinking
+  problem: Western wants a health program that stands out, and needs to know what already exists.
+  what_i_did: So far, I've benchmarked 12 Canadian programs with my team. I reviewed Manitoba and Saskatchewan.
+  result: Still in progress. Entrepreneurship is the biggest gap so far, and international schools are next.
+sheets:
+- tab: Question
+  title: Health care runs on teams, but students train apart
+  text: |-
+    We're looking for a program that teaches health students to work across professions and create something new, in one experience.
+
+    I'm 1 of 24 fellows, chosen from 220 applicants.
+  visual:
+  - _block: overlap
+    left: Working across professions
+    right: Building something new
+    middle: Who does both?
+- tab: Benchmark
+  title: Entrepreneurship is the biggest gap
+  text: |-
+    We scored 12 Canadian programs on the same eight areas, from 0 (not offered) to 4 (exceptional).
+
+    Schools are strongest at hands-on learning. They're weakest at helping health students start something of their own.
+  visual:
+  - _block: bars
+    title: Average score across the programs
+    compact: true
+    maximum: 4
+    items:
+    - label: Hands-on learning
+      shown: '3.2'
+      value: 3.17
+    - label: Research
+      shown: '3.0'
+      value: 3
+    - label: Curriculum
+      shown: '2.9'
+      value: 2.92
+    - label: Career outcomes
+      shown: '2.6'
+      value: 2.58
+    - label: Industry partnerships
+      shown: '2.6'
+      value: 2.58
+    - label: Across professions
+      shown: '2.3'
+      value: 2.33
+    - label: Technology and AI
+      shown: '2.0'
+      value: 2
+    - label: Entrepreneurship
+      shown: '1.7'
+      value: 1.73
+      highlight: true
+    note: First-pass scores from public information. Entrepreneurship covers 11 programs and technology covers 10.
+- tab: Findings
+  title: Plenty of schools do one half well
+  text: |-
+    We haven't found one that fully brings both together for every health student.
+
+    Ottawa comes closest, but its sprints are optional and run outside Health Sciences.
+  visual:
+  - _block: table
+    headings:
+    - School
+    - What stands out
+    - What's missing
+    rows:
+    - cells:
+      - Waterloo
+      - A capstone solving real problems with partners
+      - Formal learning across professions
+    - cells:
+      - Ottawa
+      - Weekend health sprints with every faculty
+      - Optional, outside Health Sciences
+      highlight: true
+    - cells:
+      - Montréal
+      - Team care courses co-taught by patients
+      - An innovation component
+    - cells:
+      - Saskatchewan
+      - A small team running short online events
+      - Entrepreneurship, as far as we could find
+- tab: Western
+  title: Western's gap is access, not resources
+  text: |-
+    Most of what Western offers is optional, so students have to go looking for it.
+
+    It also has an advantage. Many of its health professions share one faculty, while schools like Montréal split them up.
+  visual:
+  - _block: columns
+    columns:
+    - title: What Western has
+      points:
+      - The Morrissette Institute for Entrepreneurship
+      - An interprofessional education day
+      - Strong ties to London's hospitals and research institutes
+    - title: What's missing
+      points:
+      - Entrepreneurship in every Health Sciences degree
+      - One experience that mixes professions and building something
+- tab: What's next
+  title: 'Next up: international schools, then interviews'
+  text: |-
+    Websites show what schools offer, not whether it works. That's what the interviews are for.
+
+    One early idea from our team is a short, for-credit challenge each term, with mixed teams and local hospitals as partners. We still need to test it.
+  visual:
+  - _block: cards
+    items:
+    - label: Done
+      title: Compare 12 Canadian programs
+    - label: Next
+      title: Scan international schools
+      highlight: true
+    - label: Then
+      title: Interview about 10 people who run these programs
+    - label: January 2027
+      title: Final report with our recommendation

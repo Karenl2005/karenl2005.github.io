@@ -1,0 +1,656 @@
+# The forms you see in Pages CMS. It only describes your content files.
+media:
+- name: images
+  label: Pictures
+  input: media/images
+  output: /images
+  categories:
+  - image
+  rename: safe
+- name: files
+  label: Resume and files
+  input: media/files
+  output: /files
+  extensions:
+  - pdf
+  rename: safe
+content:
+- name: settings
+  label: Resume and contact
+  type: file
+  path: content/settings.yml
+  fields:
+  - name: resume
+    label: Resume (PDF)
+    type: file
+    description: Upload a new PDF and pick it here. Check it has nothing you want kept private.
+    options:
+      media: files
+      extensions:
+      - pdf
+  - name: email
+    label: Email
+    type: string
+  - name: linkedin
+    label: LinkedIn link
+    type: string
+  - name: footer_heading
+    label: Footer heading
+    type: string
+  - name: footer_text
+    label: Footer text
+    type: string
+  - name: site_title
+    label: Browser tab title
+    type: string
+  - name: site_description
+    label: Google description
+    type: text
+  - name: web_address
+    label: Web address
+    type: string
+    description: Your full address, starting with https://. Used for link previews.
+- name: home
+  label: Home page
+  type: file
+  path: content/home.yml
+  fields:
+  - name: name
+    label: Name in the menu
+    type: string
+  - name: greeting
+    label: Handwritten greeting
+    type: string
+  - name: headline
+    label: Headline
+    type: string
+  - name: intro
+    label: Intro
+    type: text
+    description: Leave a blank line between paragraphs. Put **two stars** around words to make them bold.
+  - name: button
+    label: Button text
+    type: string
+  - name: resume_button
+    label: Resume button text
+    type: string
+  - name: photo
+    label: Photo
+    type: image
+    options:
+      media: images
+  - name: photo_description
+    label: Describe the photo
+    type: string
+    description: For people using a screen reader
+  - name: work_heading
+    label: Heading above your projects
+    type: string
+- name: projects
+  label: Projects
+  type: collection
+  path: content/projects
+  filename: '{short_name}.yml'
+  view:
+    fields:
+    - title
+    - organization
+    - order
+    - featured
+    - show
+    primary: title
+    sort:
+    - order
+    default:
+      sort: order
+      order: asc
+  fields:
+  - name: title
+    label: Title
+    type: string
+    description: Say what it is in plain words
+    required: true
+  - name: organization
+    label: Organization
+    type: string
+  - name: role
+    label: Your role
+    type: string
+  - name: short_name
+    label: Short name
+    type: string
+    description: Used on the "Next project" button and in the web link
+    required: true
+  - name: status
+    label: Status
+    type: string
+    description: Optional, such as In progress
+  - name: icon
+    label: Icon
+    type: select
+    options:
+      values:
+      - takeout-bag
+      - festival-ticket
+      - mended-takeout-box
+      - graduation-cap
+      - planner
+      - envelope
+      - game-console
+    default: planner
+  - name: cover
+    label: Home page picture
+    type: object
+    fields:
+    - name: color
+      label: Background
+      type: select
+      options:
+        values:
+        - peach
+        - lilac
+        - clay
+        - blue
+        - teal
+        - yellow
+        - green
+      default: teal
+    - name: images
+      label: Screenshots
+      type: image
+      description: One or two. If you add these, the options below are ignored
+      options:
+        media: images
+      list:
+        max: 2
+    - name: bars
+      label: Small chart
+      type: object
+      fields:
+      - name: label
+        label: Label
+        type: string
+      - name: value
+        label: Bar length
+        type: number
+      - name: highlight
+        label: Make it yellow
+        type: boolean
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{label}'
+    - name: labels
+      label: Paper slips
+      type: string
+      description: Up to three. The last one is green
+      list: true
+    - name: growth
+      label: Before and after
+      type: object
+      fields:
+      - name: before
+        label: Before
+        type: string
+      - name: after
+        label: After
+        type: string
+      - name: label
+        label: Word under the number
+        type: string
+  - name: order
+    label: Position
+    type: number
+    description: 1 comes first
+  - name: featured
+    label: Show right away
+    type: boolean
+    description: On puts it on the home page. Off puts it behind the See more button. Three looks best.
+  - name: show
+    label: Show on the site
+    type: boolean
+    default: true
+  - name: overview
+    label: Overview sheet
+    type: object
+    fields:
+    - name: summary
+      label: What it is, in one sentence
+      type: text
+    - name: team
+      label: Team
+      type: string
+    - name: when
+      label: When
+      type: string
+    - name: skills
+      label: Skills
+      type: string
+    - name: problem
+      label: The problem
+      type: text
+    - name: what_i_did
+      label: What I did
+      type: text
+    - name: result
+      label: Result
+      type: text
+    - name: link
+      label: Button link
+      type: string
+      description: Optional
+    - name: link_text
+      label: Button text
+      type: string
+  - name: sheets
+    label: Sheets
+    type: object
+    fields:
+    - name: tab
+      label: Tab name
+      type: string
+      description: One word is best
+    - name: title
+      label: Title
+      type: string
+      description: Say the point, not just the topic
+    - name: text
+      label: Text
+      type: text
+      description: Leave a blank line between paragraphs. Put **two stars** around words to make them bold. Aim for two short paragraphs.
+    - name: visual
+      label: Visual
+      type: block
+      list:
+        max: 1
+      blocks:
+      - name: cards
+        label: Cards
+        fields:
+        - name: items
+          label: Cards
+          type: object
+          fields:
+          - name: label
+            label: Small label
+            type: string
+          - name: title
+            label: Text
+            type: string
+          - name: note
+            label: Extra line
+            type: string
+          - name: highlight
+            label: Make it yellow
+            type: boolean
+          list:
+            collapsible:
+              collapsed: true
+              summary: '{title}'
+      - name: columns
+        label: Two lists
+        fields:
+        - name: columns
+          label: Lists
+          type: object
+          fields:
+          - name: title
+            label: Heading
+            type: string
+          - name: points
+            label: Points
+            type: string
+            list: true
+          list:
+            collapsible:
+              collapsed: true
+              summary: '{title}'
+      - name: bars
+        label: Bar chart
+        fields:
+        - name: title
+          label: Chart title
+          type: string
+        - name: items
+          label: Bars
+          type: object
+          fields:
+          - name: label
+            label: Label
+            type: string
+          - name: shown
+            label: Number people see
+            type: string
+            description: For example $64.00 or 3.2
+          - name: value
+            label: Bar length
+            type: number
+            description: The plain number
+          - name: line
+            label: Yellow marker at
+            type: number
+            description: Optional
+          - name: goal
+            label: Yellow goal at
+            type: number
+            description: Optional
+          - name: highlight
+            label: Make it yellow
+            type: boolean
+          list:
+            collapsible:
+              collapsed: true
+              summary: '{label}: {shown}'
+        - name: maximum
+          label: Full bar equals
+          type: number
+        - name: compact
+          label: Compact layout
+          type: boolean
+        - name: note
+          label: Note under the chart
+          type: string
+      - name: numbers
+        label: Big numbers
+        fields:
+        - name: items
+          label: Numbers
+          type: object
+          fields:
+          - name: number
+            label: Number
+            type: string
+          - name: text
+            label: What it means
+            type: string
+          list:
+            collapsible:
+              collapsed: true
+              summary: '{number} {text}'
+      - name: dots
+        label: Dots out of 10
+        fields:
+        - name: items
+          label: Rows
+          type: object
+          fields:
+          - name: count
+            label: How many out of 10
+            type: number
+          - name: text
+            label: Text after "in 10"
+            type: string
+          list:
+            collapsible:
+              collapsed: true
+              summary: '{count} in 10 {text}'
+      - name: table
+        label: Table
+        fields:
+        - name: headings
+          label: Column headings
+          type: string
+          list: true
+        - name: rows
+          label: Rows
+          type: object
+          fields:
+          - name: cells
+            label: Cells, left to right
+            type: string
+            list: true
+          - name: highlight
+            label: Make it yellow
+            type: boolean
+          list:
+            collapsible:
+              collapsed: true
+              summary: Row {index}
+      - name: phones
+        label: App screens
+        fields:
+        - name: items
+          label: Screens
+          type: object
+          fields:
+          - name: image
+            label: Picture
+            type: image
+            options:
+              media: images
+          - name: description
+            label: Describe the picture
+            type: string
+            description: For people using a screen reader
+          list:
+            collapsible:
+              collapsed: true
+              summary: '{description}'
+      - name: pictures
+        label: Pictures with captions
+        fields:
+        - name: items
+          label: Pictures
+          type: object
+          fields:
+          - name: image
+            label: Picture
+            type: image
+            options:
+              media: images
+          - name: title
+            label: Bold caption
+            type: string
+          - name: caption
+            label: Caption
+            type: string
+          - name: description
+            label: Describe the picture
+            type: string
+            description: For people using a screen reader
+          list:
+            collapsible:
+              collapsed: true
+              summary: '{title}'
+        - name: note
+          label: Note underneath
+          type: string
+      - name: before_after
+        label: Before and after
+        fields:
+        - name: before_label
+          label: First label
+          type: string
+        - name: before
+          label: First text, crossed out
+          type: string
+        - name: after_label
+          label: Second label
+          type: string
+        - name: after
+          label: Second text
+          type: string
+      - name: steps
+        label: Steps
+        fields:
+        - name: items
+          label: Steps, top to bottom
+          type: string
+          list: true
+      - name: timeline
+        label: Timeline
+        fields:
+        - name: items
+          label: Moments
+          type: object
+          fields:
+          - name: time
+            label: When
+            type: string
+          - name: text
+            label: What happens
+            type: string
+          - name: highlight
+            label: Make it yellow
+            type: boolean
+          list:
+            collapsible:
+              collapsed: true
+              summary: '{time}: {text}'
+      - name: five_whys
+        label: Asking why
+        fields:
+        - name: items
+          label: Chain
+          type: object
+          fields:
+          - name: question
+            label: Question above it
+            type: string
+          - name: answer
+            label: Answer
+            type: string
+          list:
+            collapsible:
+              collapsed: true
+              summary: '{answer}'
+      - name: ideas
+        label: Idea notes
+        fields:
+        - name: items
+          label: Ideas
+          type: object
+          fields:
+          - name: text
+            label: Idea
+            type: string
+          - name: note
+            label: Handwritten note
+            type: string
+          - name: highlight
+            label: Make it yellow
+            type: boolean
+          list:
+            collapsible:
+              collapsed: true
+              summary: '{text}'
+        - name: footer
+          label: Line underneath
+          type: string
+      - name: overlap
+        label: Overlapping circles
+        fields:
+        - name: left
+          label: Left circle
+          type: string
+        - name: right
+          label: Right circle
+          type: string
+        - name: middle
+          label: Middle
+          type: string
+      - name: grid
+        label: Squares
+        fields:
+        - name: items
+          label: Squares
+          type: object
+          fields:
+          - name: text
+            label: Text
+            type: string
+          - name: highlight
+            label: Make it yellow
+            type: boolean
+          list:
+            collapsible:
+              collapsed: true
+              summary: '{text}'
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{tab}: {title}'
+- name: about
+  label: About me
+  type: file
+  path: content/about.yml
+  fields:
+  - name: heading
+    label: Heading
+    type: string
+  - name: text
+    label: Text
+    type: text
+    description: Leave a blank line between paragraphs. Put **two stars** around words to make them bold.
+  - name: photos
+    label: Photos
+    type: object
+    fields:
+    - name: image
+      label: Picture
+      type: image
+      options:
+        media: images
+    - name: caption
+      label: Handwritten caption
+      type: string
+    - name: description
+      label: Describe the picture
+      type: string
+      description: For people using a screen reader
+    list:
+      min: 2
+      max: 3
+      collapsible:
+        collapsed: true
+        summary: '{caption}'
+  - name: note
+    label: Yellow note
+    type: object
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: items
+      label: Lines
+      type: string
+      list: true
+- name: playground
+  label: Playground
+  type: file
+  path: content/playground.yml
+  fields:
+  - name: heading
+    label: Heading
+    type: string
+  - name: text
+    label: Line under it
+    type: string
+  - name: project
+    label: Project
+    type: object
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: text
+      label: Text
+      type: text
+    - name: image
+      label: Picture
+      type: image
+      options:
+        media: images
+    - name: description
+      label: Describe the picture
+      type: string
+      description: For people using a screen reader
+    - name: link
+      label: Link
+      type: string
+    - name: link_text
+      label: Button text
+      type: string
+settings:
+  content:
+    merge: true

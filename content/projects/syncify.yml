@@ -1,0 +1,129 @@
+title: 'An AI calendar that fixes your day when plans change'
+organization: Syncify
+role: UX Research and Product Design Lead
+short_name: Syncify
+icon: planner
+cover:
+  color: teal
+  images:
+  - /images/syncify-conflict.webp
+  - /images/syncify-friends.webp
+order: 6
+featured: false
+show: true
+overview:
+  summary: Syncify is an AI calendar that rearranges your day when plans change.
+  team: Six Ivey HBA1 students
+  when: April 2026
+  skills: Design thinking, user research, prototyping
+  problem: Student schedules change constantly, but calendars are static and have to be fixed by hand.
+  what_i_did: Led research and design through five stages of design thinking, and built the prototype.
+  result: From open question to working prototype in four weeks, with one of the top grades in the class.
+  link: https://bell-read-20592972.figma.site
+  link_text: Try the prototype
+sheets:
+- tab: Empathize
+  title: We asked what students do, not what they want
+  text: |-
+    I wrote a 20-question survey and collected 35 responses from Western and other schools.
+
+    We turned what we heard into one persona and followed his day. One surprise meeting was enough to cost him his workout and his study group.
+  visual:
+  - _block: timeline
+    items:
+    - time: Morning
+      text: His calendar is already packed
+    - time: After class
+      text: A last-minute meeting lands on his workout
+      highlight: true
+    - time: Evening
+      text: He's missed the gym, and everyone he'd study with has gone home
+- tab: Define
+  title: The problem wasn't planning. It was replanning
+  text: |-
+    We grouped the pain points into themes, then kept asking why until we reached the cause.
+
+    That changed the brief. Students didn't need another planner. They needed one that could keep up.
+  visual:
+  - _block: five_whys
+    items:
+    - answer: He missed his workout.
+    - question: Why?
+      answer: A new meeting took the slot.
+    - question: Why wasn't it moved?
+      answer: Rebuilding the day by hand takes too much effort.
+    - question: Why by hand?
+      answer: Calendars are static. Student days aren't.
+- tab: Ideate
+  title: Six ideas first, one direction second
+  text: |-
+    Everyone came up with a solution alone before sharing, so the loudest voice didn't decide. Then we built on the themes that kept repeating.
+
+    Mine became the friends feature, and I also suggested scheduling based on habits.
+  visual:
+  - _block: ideas
+    items:
+    - text: Auto-schedule around new events
+    - text: Match friends for shared plans
+      note: my idea
+      highlight: true
+    - text: Plan A, B and C for uncertain days
+    - text: A coach that sets priorities
+    - text: Reminders by text
+    - text: Block distracting apps
+    footer: 'Themes we kept: **automation, personalization, connection**'
+- tab: Prototype
+  title: Syncify suggests the fix, and you approve it
+  text: |-
+    I designed the logo and built the prototype. I used ChatGPT to write the prompts and Figma Make to generate screens, then refined them by hand.
+
+    It moves flexible plans, suggests times based on habits and finds overlap with friends.
+  visual:
+  - _block: phones
+    items:
+    - image: /images/syncify-conflict.webp
+      description: Syncify moving a gym session from 5 PM to 7 PM to fit a study session
+    - image: /images/syncify-friends.webp
+      description: Syncify showing when friends are free
+- tab: Test
+  title: Testing showed it was asking for too much
+  text: |-
+    We took turns walking through a realistic day as the user, then changed what got in the way.
+
+    We also planned for the biggest risks, trust and privacy.
+  visual:
+  - _block: table
+    headings:
+    - What we saw
+    - What we changed
+    rows:
+    - cells:
+      - Users still had to manage too much themselves
+      - Syncify makes more of the decisions
+    - cells:
+      - It wasn't clear what to do after a conflict
+      - A simpler screen with one suggested fix
+    - cells:
+      - People may not trust AI with their day
+      - See every change, and keep the original if you want
+    - cells:
+      - Calendars hold personal information
+      - Opt-in sharing, and only the minimum data stored
+- tab: Reflection
+  title: I'd test it with strangers
+  text: |-
+    We only tested it on each other, and we already knew how it worked.
+
+    What I'm keeping from this project: think alone before you think together, and define the problem before you open Figma.
+  visual:
+  - _block: columns
+    columns:
+    - title: What I'd do next
+      points:
+      - Run usability tests with people who've never seen it
+      - Study Motion and Reclaim, which already automate scheduling
+      - Bet on the friends feature, where I think Syncify could stand out
+    - title: What I'd measure
+      points:
+      - Suggested fixes accepted per week
+      - Whether people are still using it after 8 weeks

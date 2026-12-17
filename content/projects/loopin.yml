@@ -1,0 +1,122 @@
+title: 'A wristband that finds your friends at festivals'
+organization: LoopIn
+role: Co-Founder
+short_name: LoopIn
+icon: festival-ticket
+cover:
+  color: lilac
+  images:
+  - /images/loopin-map.webp
+  - /images/loopin-find.webp
+order: 2
+featured: true
+show: true
+overview:
+  summary: LoopIn is a wristband and app that show you where your friends are at a festival, even with no cell service.
+  team: Five co-founders
+  when: September 2026 - present
+  skills: Customer discovery, competitive analysis, positioning
+  problem: Festival crowds overload cell networks, so texts, calls and location sharing stop working.
+  what_i_did: Led competitor and market research, interviewed customers and worked on the survey.
+  result: 68 interviews, 127 survey responses and an app prototype. Next, we build the band and beta test it.
+sheets:
+- tab: Product
+  title: Open the app, pick a friend, follow the arrow
+  text: |-
+    Everyone in the group wears a band that pairs with their phone.
+
+    The map shows where your friends are. Tap one, and an arrow and a distance take you to them. No cell service needed.
+  visual:
+  - _block: phones
+    items:
+    - image: /images/loopin-map.webp
+      description: LoopIn map showing five friends around a festival
+    - image: /images/loopin-find.webp
+      description: LoopIn find screen with an arrow pointing to a friend 230 metres away
+- tab: Problem
+  title: Losing your friends is normal, and it's stressful
+  text: |-
+    It happened to me. A friend left our group to find a bathroom, and we had to leave the festival grounds just to get enough signal to look for her.
+
+    Our survey showed we weren't the exception.
+  visual:
+  - _block: dots
+    items:
+    - count: 9
+      text: lost someone from their group in the past year
+    - count: 8
+      text: said poor cell service made it hard to reconnect
+    - count: 7
+      text: felt stressed or worried about someone's safety
+- tab: Market
+  title: Every option today has a gap
+  text: |-
+    I compared the workarounds people use with the devices already on sale.
+
+    The market leader says it has 68,000+ users, so people will buy a friend-finder. Our position: it belongs on your wrist, not in your hand.
+  visual:
+  - _block: table
+    headings:
+    - Option
+    - No signal needed
+    - Finds friends
+    - Hands-free
+    rows:
+    - cells:
+      - Location sharing
+      - 'No'
+      - 'Yes'
+      - 'No'
+    - cells:
+      - A meeting spot
+      - 'Yes'
+      - 'No'
+      - 'Yes'
+    - cells:
+      - Friend-finder devices
+      - 'Yes'
+      - 'Yes'
+      - 'No'
+    - cells:
+      - LoopIn
+      - 'Yes'
+      - 'Yes'
+      - 'Yes'
+      highlight: true
+- tab: Decision
+  title: We dropped two ideas before this one
+  text: |-
+    We'd already put work into both, but the evidence wasn't there. One problem wasn't big enough, and the other was too easy to copy.
+
+    Safety kept coming up in our runner interviews, and that's what pointed us to festivals.
+  visual:
+  - _block: cards
+    items:
+    - label: Dropped
+      title: Fuel for runners
+      note: Crowded market, and the problem wasn't big enough
+    - label: Dropped
+      title: A safety map for runners
+      note: Real worry, but easy to copy and easy to stop using
+    - label: Building
+      title: Finding friends at festivals
+      note: Urgent, common, and phones don't solve it
+      highlight: true
+- tab: Reflection
+  title: Next, we build it and test it in a real crowd
+  text: |-
+    About 8 in 10 people said they'd be likely to use LoopIn at their next outdoor festival. Now we find out how it holds up at one.
+
+    An organizer in London, Ontario is already on board, and we'd love for that to be our first event.
+  visual:
+  - _block: columns
+    columns:
+    - title: What we're doing next
+      points:
+      - Assemble the physical product
+      - Run beta tests to make sure everything works
+      - Bring it to Canadian music festivals
+    - title: What I'd do differently
+      points:
+      - Start with a problem the whole team is excited about. We moved faster once we all cared about the idea
+      - Split the work by what motivates each of us, so we keep that energy as we build

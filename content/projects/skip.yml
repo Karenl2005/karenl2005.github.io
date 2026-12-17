@@ -1,0 +1,114 @@
+title: 'Testing offers to keep Skip+ members ordering'
+organization: SkipTheDishes
+role: Product Management Intern
+short_name: SkipTheDishes
+icon: takeout-bag
+cover:
+  color: peach
+  images:
+  - /images/skip-email-inactive.webp
+  - /images/skip-email-active.webp
+order: 1
+featured: true
+show: true
+overview:
+  summary: I designed and ran an offer test for Skip+, SkipTheDishes' paid membership.
+  team: Brief owner, with Creative and Owned Channels
+  when: January - February 2026
+  skills: Experimentation, segmentation, lifecycle
+  problem: Free trials were expiring, and members had to decide if Skip+ was worth paying for.
+  what_i_did: Paired a higher discount with a higher minimum order, for two segments in three cities.
+  result: Average orders landed 28% to 35% above the minimum, in both runs.
+sheets:
+- tab: Problem
+  title: The goal changed from getting sign-ups to keeping them
+  text: |-
+    Skip+ had grown quickly through free trials, and a wave of them was about to end. Members now had to choose to pay.
+
+    I owned the project from the brief to the final recommendation.
+  visual:
+  - _block: before_after
+    before_label: Before
+    before: How do we get more members?
+    after_label: Now
+    after: Why would they stay?
+- tab: Hypothesis
+  title: A bigger discount works if a bigger order pays for it
+  text: |-
+    Skip's vouchers usually capped at around 25% off. Going higher should make the membership feel more valuable, but it cuts into margin.
+
+    So the offer only unlocked on a bigger order. Inactive members got the deeper discount because they needed a stronger reason to come back.
+  visual:
+  - _block: pictures
+    items:
+    - image: /images/skip-email-active.webp
+      description: 'Skip+ email header: 25% off for being a Skip+ member'
+      title: Active members
+      caption: 25% off up to $20, $50 minimum
+    - image: /images/skip-email-inactive.webp
+      description: 'Skip+ email header: Upgrade dinner with 30% off'
+      title: Inactive for 30+ days
+      caption: 30% off up to $20, $40 minimum
+    note: Two runs in Toronto, Winnipeg and Calgary. 300K+ codes each, by email, push and in-app message.
+- tab: Tradeoff
+  title: My instinct was based on the wrong customer
+  text: |-
+    I wanted a lower minimum for inactive members, because one meal rarely costs more than $30. My manager knew Skip+ members better and pushed for $40.
+
+    We went with $40. Now I check my assumptions with whoever is closest to the customer before I pick a number.
+  visual:
+  - _block: cards
+    items:
+    - label: What I assumed
+      title: Members spend like the students I know
+    - label: What we knew
+      title: Paying members behave differently from everyone else
+    - label: What happened
+      title: Inactive members averaged $52 to $54, well over the minimum
+      highlight: true
+- tab: Results
+  title: It held up twice, in both segments
+  text: |-
+    82% to 87% of active members ordered again within 28 days, and so did 53% to 56% of inactive members.
+
+    The small change between runs is probably noise. The consistency is what gave me confidence to recommend scaling it.
+  visual:
+  - _block: bars
+    title: Average order vs. the minimum
+    maximum: 70
+    items:
+    - label: Active, January
+      shown: $64.00
+      value: 64
+      line: 50
+    - label: Active, February
+      shown: $65.25
+      value: 65.25
+      line: 50
+    - label: Inactive, January
+      shown: $52.58
+      value: 52.58
+      line: 40
+    - label: Inactive, February
+      shown: $54.12
+      value: 54.12
+      line: 40
+    note: The yellow line is the minimum order.
+- tab: Reflection
+  title: Scale the active offer, then find the ceiling
+  text: |-
+    Both groups cleared their minimum by more than $12 on average, so there's room to ask for more.
+
+    My contract ended soon after the second run, with the next test ready to hand off.
+  visual:
+  - _block: columns
+    columns:
+    - title: What I recommended
+      points:
+      - Make the active offer a standing Skip+ perk
+      - Test $55 and $45 minimums next
+    - title: What I'd do differently
+      points:
+      - Add a control group, to separate the offer's impact from normal ordering
+      - Split results by city, in case one market carried them
+      - Agree on what success looks like before launch

@@ -1,0 +1,81 @@
+title: 'Growing a charity''s Instagram from 15K to 50K+'
+organization: Sending Sunshine
+role: Social Media Manager
+short_name: Sending Sunshine
+icon: envelope
+cover:
+  color: yellow
+  growth:
+    before: 15K
+    after: 50K+
+    label: followers
+order: 3
+featured: true
+show: true
+overview:
+  summary: I grew the audience and volunteer base for a Canadian charity that sends handwritten cards to seniors.
+  team: Led a team of 15 creators
+  when: February 2024 - March 2026
+  skills: Growth, content strategy, team leadership
+  problem: The charity runs on handwritten cards, so it needs a steady flow of new volunteers.
+  what_i_did: Led 15 creators through 100+ campaigns, testing creative and messaging every week.
+  result: Instagram grew from 15K to 50K+ followers, and engagement rose 40%.
+sheets:
+- tab: Problem
+  title: Followers don't write cards. Volunteers do
+  text: Every card depends on someone choosing to write it. So growth on social had to turn into people taking part, not just watching.
+  visual:
+  - _block: steps
+    items:
+    - See a post
+    - Follow along
+    - Write a card for a senior
+- tab: System
+  title: A weekly loop, so we weren't guessing
+  text: I led 15 creators across Instagram, TikTok and Pinterest. Each week's results shaped what we made the next week.
+  visual:
+  - _block: cards
+    items:
+    - label: Make
+      title: 15 to 20 posts a week
+    - label: Test
+      title: 3 to 5 A/B tests on creative and messaging
+    - label: Repeat
+      title: Keep what works and drop what doesn't
+      highlight: true
+- tab: Campaign
+  title: We hoped for 60 entries and got over 500
+  text: |-
+    I planned the Sunshine Bingo Challenge for July 2025: finish five small acts in a row, send a photo and enter a gift card draw.
+
+    Every square was tied to a goal, so playing meant writing a card, sharing a post or bringing in a friend. Our target was 40 to 60 entries.
+  visual:
+  - _block: grid
+    items:
+    - text: Complete 2 cards for 2 different seniors
+    - text: Tag 3 friends to take the challenge
+    - text: Call a grandparent or family member
+    - text: Share a kindness quote on your story
+    - text: Write a card with a friend
+      highlight: true
+    - text: Thank a senior for their contributions
+    - text: Share a happy summer memory in a card
+    - text: Post about us on your story
+    - text: Help a senior in your community
+- tab: Results
+  title: Instagram tripled, but the cards are what count
+  text: |-
+    Followers helped people find us. What matters is how many of them picked up a pen.
+
+    Along the way, engagement rose 40% and volunteer engagement rose 35%.
+  visual:
+  - _block: numbers
+    items:
+    - number: 300K+
+      text: cards written for seniors
+    - number: 20K+
+      text: volunteers in 200+ chapters
+    - number: 50K+
+      text: Instagram followers, up from 15K
+    - number: 500+
+      text: people in the Bingo challenge

@@ -1,0 +1,24 @@
+heading: About me
+text: |-
+  I'm a dual degree student at Western, studying business at Ivey and Health Sciences. I graduate in 2028. I'm most interested in healthcare, fintech, consumer products and startups.
+
+  I care about social impact and sustainability. I run business case sessions at four London high schools, and I led a sustainable packaging case competition with MadeGood.
+
+  Outside of school, I paint, make YouTube videos (150K views so far) and love extreme sports like paragliding. I speak conversational Mandarin too.
+photos:
+- image: /images/madegood-case.jpg
+  description: Two presenters, one speaking into a microphone, beside a slide that reads MadeGood Packaging Strategy Case
+  caption: our case competition
+- image: /images/paragliding.jpg
+  description: Karen paragliding in tandem over green hills, reaching toward the camera
+  caption: paragliding
+- image: /images/algonquin-trail.jpg
+  description: Karen on a forest trail at Algonquin Park in autumn, one arm in the air
+  caption: Algonquin Park
+note:
+  title: right now I'm
+  items:
+  - prepping to test LoopIn at a rave
+  - training for Hyrox
+  - planning a Dolomites trip
+  - painting, a lot
