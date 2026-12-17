@@ -1,24 +1,20 @@
-title: 'Winning customers back after a bad delivery'
+title: Testing 3 rewards to win customers back after a bad delivery
 organization: SkipTheDishes
 role: Product Management Intern
 short_name: Make It Right
 icon: mended-takeout-box
 cover:
-  color: clay
-  labels:
-  - Points
-  - Voucher
-  - Account credit
+  picture: /images/cover-make-it-right.webp
 order: 4
 featured: false
 show: true
 overview:
-  summary: I led Make It Right, a $15,000 pilot to win back Skip+ members after a delivery issue.
+  summary: I led Make It Right, a $15,000 test to see which of three rewards best won back Skip+ members.
   team: Pilot lead, with Customer Engagement and Creative
   when: May - June 2025
   skills: Product brief, KPI setting, A/B/C testing
   problem: Members were slower to reorder after a delivery issue, and Skip's old recovery program had stopped running.
-  what_i_did: Led the revamp, from the analysis and brief to a three-way test.
+  what_i_did: Led the revamp, from the analysis and brief to testing a voucher, points and account credit against each other.
   result: Account credit was used the most. Other priorities came first, so it wasn't rolled out.
 sheets:
 - tab: Problem
@@ -34,18 +30,20 @@ sheets:
       title: '"Should I try Skip again?"'
     - label: They get a refund
       title: '"What if the same thing happens?"'
-    - label: Make It Right
-      title: An apology with a reason to come back
+    - label: Make It Right program
+      title: '"They said sorry and gave me $10. I''ll try again."'
       highlight: true
 - tab: Metric
-  title: I measured day 7, because that's where people slip away
+  title: 'The metric: how many members order again within 7 days'
   text: |-
-    Reordering slowed down between day 7 and day 14. So the goal was to bring people back a week sooner, before the habit fades.
+    We tracked the 7-day reorder rate: the share of members who order again within a week of a delivery issue.
 
-    Members with a refunded delivery fee or tip had the lowest reorder rate, so they got their own target.
+    I chose day 7 because reordering slowed down between day 7 and day 14. So the goal was to bring people back before the habit faded.
+
+    Members with a refunded delivery fee or tip had the lowest rate, so they got their own target.
   visual:
   - _block: bars
-    title: Members who reorder within 7 days
+    title: 7-day reorder rate after a delivery issue
     maximum: 100
     items:
     - label: All delivery issues
@@ -58,25 +56,25 @@ sheets:
       goal: 75
     note: Green is where we started. Yellow is the goal.
 - tab: Test
-  title: Same value, three kinds of reward
+  title: We tested 3 rewards to see which was most effective
   text: |-
-    Each offer was worth about $10, with a $5,000 budget and a target of 500 redemptions per group.
+    Each group of members got a different reward after a delivery issue: a voucher, points or account credit.
 
-    Keeping the value equal meant we were testing the type of reward, not the size.
+    Every reward was worth about $10, so we were testing the type of reward, not the size. Each group had a $5,000 budget and a target of 500 redemptions.
   visual:
   - _block: cards
     items:
-    - label: Voucher
+    - label: 'Reward 1: voucher'
       title: $10 off the next order
-    - label: Points
+    - label: 'Reward 2: points'
       title: 10,000 points after the next order
-    - label: Credit
+    - label: 'Reward 3: account credit'
       title: $10 already in the account
       highlight: true
 - tab: Result
-  title: The easiest reward won
+  title: Account credit was used the most
   text: |-
-    Credit was used the most. There was no code to remember and nothing to do first.
+    It was also the easiest of the three. There was no code to remember and nothing to do first.
 
     My director supported the program, but more urgent priorities came up and it wasn't rolled out.
   visual:

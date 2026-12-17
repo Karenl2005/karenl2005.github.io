@@ -142,6 +142,12 @@ content:
     label: Home page picture
     type: object
     fields:
+    - name: picture
+      label: Full picture
+      type: image
+      description: Fills the whole space. If you add one, everything below is ignored
+      options:
+        media: images
     - name: color
       label: Background
       type: select
@@ -242,6 +248,20 @@ content:
     - name: link_text
       label: Button text
       type: string
+    - name: links
+      label: More links
+      type: object
+      fields:
+      - name: text
+        label: Text
+        type: string
+      - name: link
+        label: Link
+        type: string
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{text}'
   - name: sheets
     label: Sheets
     type: object
@@ -497,6 +517,48 @@ content:
             collapsible:
               collapsed: true
               summary: '{time}: {text}'
+      - name: features
+        label: App features
+        fields:
+        - name: items
+          label: Features
+          type: object
+          fields:
+          - name: image
+            label: Picture
+            type: image
+            options:
+              media: images
+          - name: description
+            label: Describe the picture
+            type: string
+            description: For people using a screen reader
+          - name: title
+            label: Feature
+            type: string
+          - name: what
+            label: What it does
+            type: string
+          - name: why
+            label: Why you included it
+            type: string
+          list:
+            collapsible:
+              collapsed: true
+              summary: '{title}'
+      - name: prototype
+        label: Clickable prototype
+        fields:
+        - name: link
+          label: Prototype link
+          type: string
+        - name: description
+          label: Describe it
+          type: string
+          description: For people using a screen reader
+        - name: caption
+          label: Caption
+          type: string
       - name: five_whys
         label: Asking why
         fields:

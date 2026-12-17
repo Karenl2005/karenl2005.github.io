@@ -1,52 +1,64 @@
-title: 'Planning a new health program for Western'
+title: Rethinking how Western teaches health sciences
 organization: Western University
 role: Innovation Fellow
 short_name: Western University
 status: In progress
 icon: graduation-cap
 cover:
-  color: blue
-  bars:
-  - label: Hands-on learning
-    value: 3.17
-  - label: Research
-    value: 3
-  - label: Across professions
-    value: 2.33
-  - label: Technology and AI
-    value: 2
-  - label: Entrepreneurship
-    value: 1.73
-    highlight: true
+  picture: /images/cover-western.webp
 order: 5
 featured: false
 show: true
 overview:
-  summary: I'm researching a new signature program for Western's Faculty of Health Sciences.
-  team: Eight fellows on market research
+  summary: I'm one of 24 students helping Western change how it teaches health sciences.
+  team: 24 students, with 8 of us on research
   when: September 2026 - present (in progress)
-  skills: Market research, benchmarking, design thinking
-  problem: Western wants a health program that stands out, and needs to know what already exists.
-  what_i_did: So far, I've benchmarked 12 Canadian programs with my team. I reviewed Manitoba and Saskatchewan.
+  skills: Market research, design thinking
+  problem: Undergrad health education is siloed. Students rarely learn with people from other health professions.
+  what_i_did: So far, I've compared 12 Canadian programs with my team. I reviewed Manitoba and Saskatchewan.
   result: Still in progress. Entrepreneurship is the biggest gap so far, and international schools are next.
+  link: https://www.uwo.ca/fhs/programs/cil/index.html
+  link_text: About the lab
 sheets:
-- tab: Question
+- tab: Problem
   title: Health care runs on teams, but students train apart
   text: |-
-    We're looking for a program that teaches health students to work across professions and create something new, in one experience.
+    At Western, undergrad health programs are siloed. You can finish a degree with very little interprofessional education (IPE), which means learning with students from other health professions.
 
-    I'm 1 of 24 fellows, chosen from 220 applicants.
+    Our job is to recommend how to bring three things into the programs Western already has.
   visual:
-  - _block: overlap
-    left: Working across professions
-    right: Building something new
-    middle: Who does both?
+  - _block: cards
+    items:
+    - label: Interprofessional education
+      title: Learn with other health professions, not just your own
+      highlight: true
+    - label: Entrepreneurship
+      title: Turn health problems into ideas you can build
+    - label: AI
+      title: Use new tools in class and in practice
+- tab: Team
+  title: Our team is proof that it works
+  text: |-
+    We come from different health programs and different years, from undergrad to grad school.
+
+    Everyone brings their own way of thinking, industry knowledge and skills. I hear perspectives here that I'd never get in my own classes, and that's the case for IPE.
+  visual:
+  - _block: numbers
+    items:
+    - number: '24'
+      text: fellows on one project
+    - number: '220'
+      text: students applied
+    - number: '8'
+      text: of us on market research
+    - number: '12'
+      text: Canadian programs compared so far
 - tab: Benchmark
   title: Entrepreneurship is the biggest gap
   text: |-
-    We scored 12 Canadian programs on the same eight areas, from 0 (not offered) to 4 (exceptional).
+    We took our 12 programs from the Maclean's rankings, so the scan was systematic and not just schools we'd heard of.
 
-    Schools are strongest at hands-on learning. They're weakest at helping health students start something of their own.
+    Then we scored each one on the same eight areas, from 0 (not offered) to 4 (exceptional). Schools are strongest at hands-on learning and weakest at entrepreneurship.
   visual:
   - _block: bars
     title: Average score across the programs
@@ -82,7 +94,7 @@ sheets:
 - tab: Findings
   title: Plenty of schools do one half well
   text: |-
-    We haven't found one that fully brings both together for every health student.
+    Some teach students to work across professions. Others teach them to build something new. We haven't found one that fully does both for every health student.
 
     Ottawa comes closest, but its sprints are optional and run outside Health Sciences.
   visual:

@@ -1,14 +1,10 @@
-title: 'Growing a charity''s Instagram from 15K to 50K+'
+title: Growing a charity's following to 50K+
 organization: Sending Sunshine
 role: Social Media Manager
 short_name: Sending Sunshine
 icon: envelope
 cover:
-  color: yellow
-  growth:
-    before: 15K
-    after: 50K+
-    label: followers
+  picture: /images/cover-sending-sunshine.webp
 order: 3
 featured: true
 show: true
@@ -19,7 +15,14 @@ overview:
   skills: Growth, content strategy, team leadership
   problem: The charity runs on handwritten cards, so it needs a steady flow of new volunteers.
   what_i_did: Led 15 creators through 100+ campaigns, testing creative and messaging every week.
-  result: Instagram grew from 15K to 50K+ followers, and engagement rose 40%.
+  result: The charity now has 50K+ followers across Instagram, TikTok and Pinterest.
+  links:
+  - text: Instagram
+    link: https://www.instagram.com/sendingsunshineca/
+  - text: TikTok
+    link: https://www.tiktok.com/@sendingsunshineca
+  - text: Pinterest
+    link: https://ca.pinterest.com/sendingsunshineca/
 sheets:
 - tab: Problem
   title: Followers don't write cards. Volunteers do
@@ -63,19 +66,16 @@ sheets:
     - text: Post about us on your story
     - text: Help a senior in your community
 - tab: Results
-  title: Instagram tripled, but the cards are what count
-  text: |-
-    Followers helped people find us. What matters is how many of them picked up a pen.
-
-    Along the way, engagement rose 40% and volunteer engagement rose 35%.
+  title: More followers, but the cards are what count
+  text: Followers helped people find us. What matters is how many of them picked up a pen.
   visual:
   - _block: numbers
     items:
     - number: 300K+
       text: cards written for seniors
     - number: 20K+
-      text: volunteers in 200+ chapters
+      text: volunteers
     - number: 50K+
-      text: Instagram followers, up from 15K
+      text: followers across Instagram, TikTok and Pinterest
     - number: 500+
       text: people in the Bingo challenge
